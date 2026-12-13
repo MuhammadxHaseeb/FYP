@@ -39,6 +39,8 @@ fyp/
 │   │   ├── feature-catalogue-v2.md      34 features, the menu, not the plan (Aug 13)
 │   │   ├── companion-behaviour.md       what the companion does, day in the life (Oct 11)
 │   │   └── spec-and-wireframes-v2.html  65 screens / 13 flows, open in a browser (pre-companion)
+│   ├── design/               LOOK: visual design
+│   │   └── design-system.md             draft v1: colours, fonts, illustration rules (not final)
 │   ├── implementation/       HOW: build plans
 │   │   ├── companion-implementation.md  rig, event contract, data model, Rive plan (Oct 11)
 │   │   ├── companion-build-guide.md     earlier step-by-step Claude Code prompts for the pet

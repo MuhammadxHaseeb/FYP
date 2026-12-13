@@ -98,7 +98,7 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 
 | # | Decision | Status | Source |
 |---|---|---|---|
-| T1 | App framework: Kotlin, Flutter or React Native | Open (choose before the Rive renderer) | CI, TS |
+| T1 | App framework: **Flutter** (Rive has a Flutter runtime; one codebase for both sides) | Leaning (decided 2026-12-13) | Owner |
 | T2 | Speech recognition model (Urdu/Punjabi code-mixed, child speech) | Open (test on real recordings) | TS |
 | T3 | OCR, job queue, storage, sync backend | Open | TS |
 | T4 | Offline-first both ends; write file before database row; IANA timezones (Pakistan has no DST) | Strong | SPEC §06 |
@@ -107,6 +107,7 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 | T7 | Templates: hand-made or pipeline-generated with light review (the "content treadmill" question) | Open (the most consequential unknown) | P §4.8, SPEC §05 |
 | T8 | Spend logged per family and per video from day one; approval gate before any paid call | Strong | SVP2 |
 | T9 | Never retry a 4xx from Gemini / ElevenLabs | Strong | SVP2, reference LESSONS |
+| T10 | Visual style: family.co-inspired (Figtree + Inter, warm neutrals, two-tone flat illustrations). Urdu script Naskh vs Nastaliq undecided | Open (draft v1; final UI still to be designed) | design-system.md |
 
 ## Research / FYP
 
@@ -127,6 +128,8 @@ Add a line whenever a decision changes. Newest first.
 
 | Date | Change | Why |
 |---|---|---|
+| 2026-12-13 | Design system draft v1 (`docs/design/design-system.md`), styled after the family.co hero. A starting point; the final UI will replace it | Owner liked family.co's fonts, colours and illustrations |
+| 2026-12-13 | T1: app framework set to Flutter | Owner's choice; Rive Flutter runtime available |
 | 2026-12-13 | Story Video Pipeline v2 proposes AI narration as default (see Conflict 1) | Not yet reconciled with proposal §4.6 |
 | 2026-12-13 | Folder reorganised; this log created from the existing docs | Project start |
 | 2026-10-11 | v3.0: feature set in tiers, companion added | See proposal App. C |
