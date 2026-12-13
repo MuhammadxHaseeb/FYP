@@ -1,0 +1,73 @@
+{
+  "title": "Love in the People's House",
+  "durationSec": 30,
+  "styleSuffix": "Cinematic photography, soft warm lighting, 8k resolution, shallow depth of field, elegant and dignified atmosphere.",
+  "characterSheet": "Julian, a 35-year-old man with short dark hair, clean-shaven, athletic build, wearing a navy blue tailored suit. Elias, a 35-year-old man with sandy brown hair, glasses, wearing a charcoal grey tailored suit. They are standing together against a plain white background, full body, neutral expressions.",
+  "mood": "cinematic swelling strings tender piano",
+  "notes": "The story moves from the cold, formal weight of history to a warm, deeply personal moment of liberation and pride.",
+  "beats": [
+    {
+      "beat": "halls-of-power",
+      "text": "The halls of power have always been silent.",
+      "tts": "[awed] The halls of power [pause] have always been silent.",
+      "imagePrompt": "Wide shot of a grand, empty White House hallway with deep red carpets, gold-framed portraits on the walls, and ornate chandeliers casting a soft glow.",
+      "start": 0.3,
+      "end": 2.97,
+      "file": "b1-halls-of-power.jpg"
+    },
+    {
+      "beat": "weight-of-history",
+      "text": "Built on secrets and the weight of a thousand heavy decisions.",
+      "tts": "[slowly] Built on secrets and the weight of a thousand [hesitant] heavy decisions.",
+      "imagePrompt": "Medium shot of a mahogany desk in a formal office, a single lamp illuminating a stack of papers, with the seal of the President visible on the wall behind it.",
+      "start": 3.57,
+      "end": 7.24,
+      "file": "b2-weight-of-history.jpg"
+    },
+    {
+      "beat": "the-blue-room",
+      "text": "But tonight, the air in the Blue Room feels different.",
+      "tts": "[curious] But tonight, the air in the Blue Room feels [softly] different.",
+      "imagePrompt": "Medium shot of the Blue Room of the White House, featuring ornate blue silk upholstery, gold trim, and moonlight streaming through a large window.",
+      "start": 7.84,
+      "end": 11.17,
+      "file": "b3-the-blue-room.jpg"
+    },
+    {
+      "beat": "the-meeting",
+      "text": "Julian and Elias stand where history was written by men who never knew their names.",
+      "tts": "Julian and Elias stand where history was written by men [sighs] who never knew their names.",
+      "imagePrompt": "Medium shot of Julian and Elias standing close to each other in the center of the Blue Room, looking into each other's eyes with intense emotion.",
+      "start": 11.77,
+      "end": 16.77,
+      "file": "b4-the-meeting.jpg"
+    },
+    {
+      "beat": "the-kiss",
+      "text": "Here, there are no protocols. Just the truth.",
+      "tts": "[relieved] Here, there are no protocols. [pause] Just the truth.",
+      "imagePrompt": "Medium close-up of Julian and Elias kissing passionately in the Blue Room. Julian has his hand on Elias's neck; Elias has his hand on Julian's chest. Their eyes are closed.",
+      "start": 17.37,
+      "end": 20.04,
+      "file": "b5-the-kiss.jpg"
+    },
+    {
+      "beat": "the-embrace",
+      "text": "A promise kept in the very heart of the capital.",
+      "tts": "[whispers] A promise kept in the very heart of the capital.",
+      "imagePrompt": "Close-up of Julian and Elias with their foreheads touching after the kiss, both smiling softly with their eyes closed, the warm room light catching the edges of their suits.",
+      "start": 20.64,
+      "end": 23.97,
+      "file": "b6-the-embrace.jpg"
+    },
+    {
+      "beat": "the-legacy",
+      "text": "A love that finally belongs in the house of the people.",
+      "tts": "[proud] A love that finally [slowly] belongs in the house of the people.",
+      "imagePrompt": "Wide shot silhouette of Julian and Elias holding hands, looking out the large window of the Blue Room toward the illuminated Washington Monument in the distance.",
+      "start": 24.57,
+      "end": 28.24,
+      "file": "b7-the-legacy.jpg"
+    }
+  ]
+}

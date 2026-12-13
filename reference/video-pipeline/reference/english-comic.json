@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Burnt-Out Genius",
+    "speed": 1.0,
+    "tags": "[rushed] [scoffs] [exhales] [firmly] [hesitant] [sighs]",
+    "note": "The manic-nihilist-scientist archetype. Comedy comes from contempt for the subject matter.",
+    "description": "A middle-aged American man with a dry, cracked, slightly slurred voice, like someone who has not slept properly in years. Speaks in erratic bursts, rushing through complicated thoughts then trailing off mid-sentence, interrupting himself to correct a detail nobody asked about. Constant undertone of contempt and exhaustion. Gravelly, unsteady pitch, frequent irritated exhales and small dismissive noises between phrases. Brilliant and completely fed up."
+  },
+  {
+    "name": "Hushed Naturalist",
+    "speed": 0.95,
+    "tags": "[softly] [whispers] [awed] [long pause] [curious]",
+    "note": "Reverent nature-documentary delivery pointed at something mundane. The gap is the joke.",
+    "description": "An elderly British man with a warm, breathy, hushed voice, speaking just above a whisper as though he is crouched behind a bush and must not be heard. Enormous reverence and wonder for whatever he is describing, with long contemplative pauses and a gentle rising lilt on the final word of each sentence. Soft, papery texture to the voice, precise diction, unhurried to the point of stillness."
+  },
+  {
+    "name": "Trailer Voice",
+    "speed": 0.95,
+    "tags": "[firmly] [slowly] [long pause] [shouting] [awed]",
+    "note": "Absurdly grave movie-trailer gravitas applied to something trivial.",
+    "description": "A deep, booming, resonant American male voice with enormous gravitas and chest resonance. Speaks slowly and portentously, leaving vast dramatic pauses between short phrases as though every clause is an earth-shattering revelation. Rich low register, heavy emphasis, building relentlessly in volume and intensity toward a climax. Sounds like the fate of the world depends on the next word."
+  },
+  {
+    "name": "Hype Gamer",
+    "speed": 1.0,
+    "tags": "[excited] [shouting] [rushed] [laughs] [gasps]",
+    "note": "Pure escalating energy. Good for fast list or countdown formats.",
+    "description": "A young American man in his twenties with a bright, loud, relentlessly energetic voice. Talks extremely fast with almost no pauses, pitch climbing higher and higher as he gets more excited, frequently cracking or breaking on the loudest words. Sounds permanently astonished by ordinary information. Nasal edge, punchy consonants, bursts of incredulous laughter mid-sentence."
+  },
+  {
+    "name": "Corporate Trainer",
+    "speed": 1.0,
+    "tags": "[happy] [firmly] [pause] [curious] [hesitant]",
+    "note": "Relentlessly chirpy onboarding-video delivery. Funny when the content is bleak.",
+    "description": "A cheerful American woman in her thirties with a bright, polished, slightly artificial corporate voice, like a workplace training video. Unfailingly upbeat and encouraging regardless of content, with practised warmth that never quite reaches sincerity. Crisp enunciation, sing-song rhythm, a small pleasant pause before every important word, and an unwavering smile audible in every syllable."
+  },
+  {
+    "name": "Conspiracy Uncle",
+    "speed": 1.05,
+    "tags": "[whispers] [nervous] [rushed] [gasps] [firmly]",
+    "note": "Urgent paranoid whisper. Strong for reveal or twist formats.",
+    "description": "A middle-aged American man speaking in an urgent, breathless near-whisper, as though he is revealing something dangerous and is worried about being overheard. Leans in close to the microphone, voice tight with excitement and paranoia, rushing through sentences then stopping abruptly. Slightly hoarse, uneven breathing, sudden jumps in volume when he gets worked up. Utterly convinced of everything he says."
+  },
+  {
+    "name": "Noir Detective",
+    "speed": 0.95,
+    "tags": "[slowly] [resigned] [sighs] [regretful] [softly]",
+    "note": "World-weary hardboiled narration. Pairs well with mundane subject matter.",
+    "description": "A weathered American man with a low, gravelly, world-weary voice, narrating like a hardboiled detective in an old crime film. Slow, heavy delivery with a permanent undertone of disappointment, as though he has seen everything and none of it worked out. Smoky rasp, long resigned pauses, flat cynical emphasis, trailing downward at the end of every sentence."
+  },
+  {
+    "name": "Unbothered Zoomer",
+    "speed": 1.0,
+    "tags": "[resigned] [slowly] [chuckles] [hesitant] [softly]",
+    "note": "Flat ironic detachment. Comedy from refusing to be impressed by anything.",
+    "description": "A young American woman in her early twenties with a flat, laconic, slightly creaky voice and heavy vocal fry. Speaks with total ironic detachment, unimpressed by everything, letting sentences fall away unfinished as if continuing were too much effort. Minimal pitch variation, dry little exhaled laughs, an audible shrug behind every statement."
+  }
+]
