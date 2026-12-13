@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Father, after a scene is recorded</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+h1,h2,p{margin:0}
+.press{transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.press:active{transform:scale(0.97)}
+.pop{animation:pop 320ms cubic-bezier(0.23,1,0.32,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0.9)}}
+.bar{transition:background-color 200ms cubic-bezier(0.23,1,0.32,1)}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion: reduce){.pop{animation-name:fade}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #1C1B1A; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 16px; font-family: Inter, sans-serif; color: #E9E6E0; overflow: hidden">
+  <div style="display: flex; align-items: center; justify-content: space-between">
+    <a href="FatherRecord.dc.html" aria-label="Back" class="press" style="width: 44px; height: 44px; border-radius: 50%; background: #2A2927; display: flex; align-items: center; justify-content: center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E9E6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+    </a>
+    <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 17px; color: #FBFAF9">Scene {{n}} of 6</span>
+    <a href="FatherHome.dc.html" class="press" style="height: 44px; padding: 0 16px; border-radius: 999px; background: #2A2927; display: flex; align-items: center; text-decoration: none; font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #E9E6E0">Take a break</a>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px" role="img" aria-label="{{progressLabel}}">
+    <sc-for list="{{bars}}" as="bar" hint-placeholder-count="6">
+      <div class="bar" style="height: 6px; border-radius: 999px; background: {{bar.bg}}"></div>
+    </sc-for>
+  </div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 20px">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+      <div class="pop" style="width: 64px; height: 64px; border-radius: 50%; background: #34C759; display: flex; align-items: center; justify-content: center">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B3D1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>
+      </div>
+      <h1 style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.015em; color: #FBFAF9">{{title}}</h1>
+      <p style="font-size: 15px; line-height: 1.45; color: #A8A6A2; max-width: 300px">Nobody hears this until you send the whole story.</p>
+    </div>
+
+    <div style="background: #2A2927; border-radius: 20px; padding: 14px; display: flex; align-items: center; gap: 14px">
+      <button class="press" aria-label="Hear this scene back" style="width: 52px; height: 52px; border-radius: 50%; border: 0; background: #FBFAF9; flex: none; display: flex; align-items: center; justify-content: center">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#171717"></path></svg>
+      </button>
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+        <span style="font-size: 15px; font-weight: 500; color: #FBFAF9">Your voice on scene {{n}}</span>
+        <span style="font-size: 13px; color: #A8A6A2">{{length}} · cleaned up automatically</span>
+      </div>
+      <svg width="62" height="44" viewBox="0 0 62 44" aria-hidden="true" style="flex: none; border-radius: 10px">
+        <rect width="62" height="44" fill="#5BBEF8"></rect>
+        <rect x="16" y="8" width="30" height="10" rx="5" fill="#FFFFFF"></rect>
+        <path d="M0 34 C18 30 36 38 62 32 L62 44 L0 44Z" fill="#3784F4"></path>
+        <path d="M31 18 C31 18 26 24 26 27 A5 5 0 0 0 36 27 C36 24 31 18 31 18Z" fill="#FFFFFF"></path>
+      </svg>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <sc-if value="{{notLast}}" hint-placeholder-val="{{ true }}">
+      <button class="press" onClick="{{next}}" style="height: 56px; border: 0; border-radius: 999px; background: #FFBE4C; display: flex; align-items: center; justify-content: center; gap: 10px; font-family: Figtree, sans-serif; font-weight: 600; font-size: 17px; color: #3D2A06">
+        Next: scene {{nextN}}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D2A06" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </button>
+    </sc-if>
+    <sc-if value="{{isLast}}" hint-placeholder-val="{{ false }}">
+      <a href="FatherReview.dc.html" class="press" style="height: 56px; border-radius: 999px; background: #FFBE4C; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-family: Figtree, sans-serif; font-weight: 600; font-size: 17px; color: #3D2A06">
+        Hear the whole story
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D2A06" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+    </sc-if>
+    <a href="FatherRecord.dc.html" class="press" style="height: 52px; border-radius: 999px; background: #2A2927; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; font-size: 15px; font-weight: 500; color: #E9E6E0">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E9E6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8"></path><path d="M4 4v4h4"></path></svg>
+      Redo scene {{n}}
+    </a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const n = (this.state && this.state.n) || 2;
+    const lengths = ['0:21', '0:19', '0:34', '0:27', '0:30', '0:33'];
+    const bars = [1, 2, 3, 4, 5, 6].map((i) => ({ bg: i <= n ? '#34C759' : '#3A3936' }));
+    return {
+      n: n,
+      nextN: n + 1,
+      bars: bars,
+      progressLabel: n + ' of 6 scenes recorded',
+      title: n >= 6 ? 'All 6 scenes are done' : 'Scene ' + n + ' is done',
+      length: lengths[n - 1],
+      isLast: n >= 6,
+      notLast: n < 6,
+      next: () => this.setState({ n: Math.min(6, n + 1) }),
+    };
+  }
+}
+</script>
+</body>
+</html>

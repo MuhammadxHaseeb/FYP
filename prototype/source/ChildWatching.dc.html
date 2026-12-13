@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Child, watching Baba's story</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.press{transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.press:active{transform:scale(0.97)}
+.prog{transform-origin:left;animation:prog 6s linear both}
+@keyframes prog{from{transform:scaleX(0.04)}to{transform:scaleX(1)}}
+.bar{transform-box:fill-box;transform-origin:center;animation:bar 700ms cubic-bezier(0.77,0,0.175,1) infinite alternate}
+@keyframes bar{to{transform:scaleY(0.35)}}
+.rise{animation:rise 320ms cubic-bezier(0.23,1,0.32,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion: reduce){.prog,.bar{animation:none}.rise{animation-name:fade}}
+h1,h2,p{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #1C1B1A; padding: 20px; display: flex; flex-direction: column; gap: 18px; font-family: Inter, sans-serif; color: #E9E6E0; overflow: hidden">
+  <div style="display: flex; align-items: center; justify-content: space-between">
+    <a href="Main.dc.html" aria-label="Back" class="press" style="width: 44px; height: 44px; border-radius: 50%; background: #2A2927; display: flex; align-items: center; justify-content: center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E9E6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+    </a>
+    <div style="display: flex; align-items: center; gap: 8px; background: #2A2927; border-radius: 999px; height: 36px; padding: 0 14px">
+      <svg width="40" height="16" viewBox="0 0 40 16" aria-hidden="true"><rect class="bar" style="animation-delay: 0ms" x="0" y="6" width="3" height="4" rx="1.5" fill="#FFBE4C"></rect><rect class="bar" style="animation-delay: 120ms" x="6" y="3" width="3" height="10" rx="1.5" fill="#FFBE4C"></rect><rect class="bar" style="animation-delay: 240ms" x="12" y="0" width="3" height="16" rx="1.5" fill="#FFBE4C"></rect><rect class="bar" style="animation-delay: 60ms" x="18" y="4" width="3" height="8" rx="1.5" fill="#FFBE4C"></rect><rect class="bar" style="animation-delay: 180ms" x="24" y="2" width="3" height="12" rx="1.5" fill="#FFBE4C"></rect><rect class="bar" style="animation-delay: 300ms" x="30" y="5" width="3" height="6" rx="1.5" fill="#FFBE4C"></rect><rect class="bar" style="animation-delay: 90ms" x="36" y="7" width="3" height="2" rx="1" fill="#FFBE4C"></rect></svg>
+      <span style="font-size: 13px; font-weight: 500; color: #FBFAF9">Baba is telling</span>
+    </div>
+  </div>
+
+  <div style="flex: 1; border-radius: 28px; background: #CFEFFF; position: relative; overflow: hidden">
+    <div role="img" aria-label="Story scene: a thirsty crow drops a pebble into a clay pot" style="position: absolute; inset: 0">
+    <div style="position: absolute; width: 74px; height: 74px; border-radius: 50%; background: #FFBE4C; top: 44px; right: 40px"></div>
+    <div style="position: absolute; width: 120px; height: 34px; border-radius: 999px; background: #FFFFFF; top: 120px; left: 26px"></div>
+    <div style="position: absolute; width: 70px; height: 24px; border-radius: 999px; background: #FFFFFF; top: 96px; left: 70px"></div>
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 200px; background: #F2DDB0"></div>
+    <div style="position: absolute; left: 0; right: 0; bottom: 160px; height: 40px; border-radius: 50% 50% 0 0; background: #F2DDB0"></div>
+    <svg width="350" height="420" viewBox="0 0 350 420" style="position: absolute; left: 0; bottom: 30px" aria-hidden="true">
+      <ellipse cx="175" cy="392" rx="96" ry="14" fill="#E4C98F"></ellipse>
+      <path d="M115 250 C100 300 110 370 140 388 L210 388 C240 370 250 300 235 250Z" fill="#D9633B"></path>
+      <path d="M118 320 C130 372 150 388 175 388 L210 388 C240 370 248 330 244 300 C220 340 160 346 118 320Z" fill="#B24E2B"></path>
+      <rect x="128" y="232" width="94" height="24" rx="12" fill="#B24E2B"></rect>
+      <rect x="150" y="274" width="50" height="8" rx="4" fill="#FFBE4C"></rect>
+      <path d="M232 168 C232 140 270 130 292 148 L318 140 L300 160 C302 186 278 200 254 196 C240 194 232 184 232 168Z" fill="#2B2A28"></path>
+      <path d="M244 176 C254 150 284 150 296 164 C286 176 266 186 244 176Z" fill="#474645"></path>
+      <circle cx="286" cy="150" r="4" fill="#FFFFFF"></circle>
+      <circle cx="287" cy="150" r="2" fill="#2B2A28"></circle>
+      <path d="M318 140 L340 146 L318 152Z" fill="#FFBE4C"></path>
+      <line x1="260" y1="196" x2="256" y2="214" stroke="#2B2A28" stroke-width="5" stroke-linecap="round"></line>
+      <line x1="274" y1="196" x2="276" y2="214" stroke="#2B2A28" stroke-width="5" stroke-linecap="round"></line>
+      <circle cx="196" cy="214" r="8" fill="#A8A6A2"></circle>
+      <path d="M200 196 q6 -10 2 -20" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="4 5"></path>
+      <circle cx="70" cy="380" r="9" fill="#A8A6A2"></circle>
+      <circle cx="88" cy="390" r="7" fill="#848281"></circle>
+      <circle cx="54" cy="392" r="6" fill="#C9C6C0"></circle>
+    </svg>
+    </div>
+    <sc-if value="{{ended}}" hint-placeholder-val="{{ false }}">
+      <a href="ChildSouvenir.dc.html" class="rise press" style="position: absolute; left: 16px; right: 16px; bottom: 16px; height: 64px; border-radius: 999px; background: #FFBE4C; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-family: Figtree, sans-serif; font-weight: 600; font-size: 18px; color: #3D2A06">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3D2A06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"></rect><path d="M3 13h18M12 9v12M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"></path></svg>
+        The end! See Mithu's gift
+      </a>
+    </sc-if>
+  </div>
+
+  <div style="display: flex; align-items: flex-end; gap: 14px">
+    <svg width="92" height="98" viewBox="0 0 200 212" aria-hidden="true" style="flex: none">
+      <ellipse cx="100" cy="196" rx="56" ry="10" fill="#2A2927"></ellipse>
+      <path d="M90 56 C86 34 102 32 104 50 C108 32 124 38 114 58Z" fill="#26A847"></path>
+      <path d="M100 52 C142 52 152 84 150 124 C148 164 124 190 100 190 C76 190 52 164 50 124 C48 84 58 52 100 52Z" fill="#34C759"></path>
+      <path d="M100 156 C122 156 138 146 146 134 C142 168 124 190 100 190 C76 190 58 168 54 134 C62 146 78 156 100 156Z" fill="#26A847"></path>
+      <circle cx="88" cy="94" r="6" fill="#2B2A28"></circle>
+      <circle cx="120" cy="94" r="6" fill="#2B2A28"></circle>
+      <circle cx="90" cy="92" r="2" fill="#FFFFFF"></circle>
+      <circle cx="122" cy="92" r="2" fill="#FFFFFF"></circle>
+      <path d="M96 106 L104 124 L112 106Z" fill="#FFBE4C"></path>
+      <path d="M64 140 C80 150 92 150 100 146" stroke="#26A847" stroke-width="12" stroke-linecap="round" fill="none"></path>
+      <path d="M136 140 C120 150 108 150 100 146" stroke="#26A847" stroke-width="12" stroke-linecap="round" fill="none"></path>
+    </svg>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 10px; padding-bottom: 8px">
+      <div style="height: 8px; border-radius: 999px; background: #2A2927; overflow: hidden">
+        <div class="prog" style="width: 100%; height: 8px; border-radius: 999px; background: #FFBE4C"></div>
+      </div>
+      <div style="display: flex; gap: 10px">
+        <button class="press" aria-label="Pause" style="width: 52px; height: 52px; border-radius: 50%; border: 0; background: #FBFAF9; display: flex; align-items: center; justify-content: center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M8 5v14M16 5v14"></path></svg>
+        </button>
+        <button class="press" onClick="{{restart}}" aria-label="Start again" style="width: 52px; height: 52px; border-radius: 50%; border: 0; background: #2A2927; display: flex; align-items: center; justify-content: center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E9E6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8"></path><path d="M4 4v4h4"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    this.startTimer();
+  }
+  componentWillUnmount() {
+    clearTimeout(this.timer);
+  }
+  startTimer() {
+    clearTimeout(this.timer);
+    this.timer = setTimeout(() => this.setState({ ended: true }), 6000);
+  }
+  renderVals() {
+    return {
+      ended: !!(this.state && this.state.ended),
+      restart: () => { this.setState({ ended: false }); this.startTimer(); },
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Father, saved and waiting for wifi</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.press{transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.press:active{transform:scale(0.97)}
+h1,h2,p{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #1C1B1A; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 22px; font-family: Inter, sans-serif; color: #E9E6E0; overflow: hidden">
+  <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center">
+    <svg width="220" height="170" viewBox="0 0 220 170" aria-hidden="true">
+      <circle cx="110" cy="88" r="64" fill="#2A2927"></circle>
+      <path d="M78 104 A18 18 0 0 1 80 68 A24 24 0 0 1 126 62 A20 20 0 0 1 144 104Z" fill="#5BBEF8"></path>
+      <circle cx="140" cy="110" r="20" fill="#1C1B1A"></circle>
+      <circle cx="140" cy="110" r="16" fill="#FFBE4C"></circle>
+      <path d="M140 102 v9 l6 4" stroke="#3D2A06" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M30 40 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#FFBE4C"></path>
+      <circle cx="196" cy="44" r="4" fill="#5BBEF8"></circle>
+    </svg>
+    <h1 style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 28px; letter-spacing: -0.02em; color: #FBFAF9">Saved on your phone</h1>
+    <p style="font-size: 15px; line-height: 1.5; color: #A8A6A2; max-width: 300px">There's no wifi right now. The story sends by itself when wifi is back. You can close the app.</p>
+  </div>
+
+  <div style="background: #2A2927; border-radius: 20px; padding: 14px 16px; display: flex; align-items: center; gap: 14px">
+    <div style="width: 44px; height: 44px; border-radius: 12px; background: #1C1B1A; flex: none; display: flex; align-items: center; justify-content: center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A8A6A2" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"></path><circle cx="12" cy="20" r="1"></circle><path d="M3 3l18 18"></path></svg>
+    </div>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 15px; font-weight: 500; color: #FBFAF9">Waiting for wifi</span>
+      <span style="font-size: 13px; color: #A8A6A2">The rain that went home · 1.1 MB · to Ayesha</span>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <a href="FatherHome.dc.html" class="press" style="height: 56px; border-radius: 999px; background: #FFBE4C; display: flex; align-items: center; justify-content: center; text-decoration: none; font-family: Figtree, sans-serif; font-weight: 600; font-size: 17px; color: #3D2A06">Done</a>
+    <a href="FatherLibrary.dc.html" class="press" style="height: 48px; border-radius: 999px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 15px; font-weight: 500; color: #E9E6E0">Record something else</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

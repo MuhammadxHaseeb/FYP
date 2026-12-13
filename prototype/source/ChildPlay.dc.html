@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Child home, nothing new, playing</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.press{transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.press:active{transform:scale(0.97)}
+@keyframes fade{from{opacity:0}}
+.float{animation:float 3.2s cubic-bezier(0.77,0,0.175,1) infinite alternate}
+@keyframes float{to{transform:translateY(-10px)}}
+@media (prefers-reduced-motion: reduce){.float{animation:none}}
+h1,h2,p{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 16px; font-family: Inter, sans-serif; color: #474645; overflow: hidden">
+  <div style="background: #F6F4EF; border-radius: 24px; padding: 14px 16px; display: flex; align-items: center; gap: 14px">
+    <svg width="96" height="92" viewBox="0 0 96 92" aria-hidden="true" style="flex: none">
+      <ellipse cx="48" cy="86" rx="40" ry="5" fill="#E7E2D8"></ellipse>
+      <rect x="44" y="44" width="8" height="42" rx="4" fill="#A07B55"></rect>
+      <circle cx="48" cy="34" r="26" fill="#34C759"></circle>
+      <circle cx="30" cy="46" r="16" fill="#26A847"></circle>
+      <circle cx="66" cy="46" r="16" fill="#26A847"></circle>
+      <circle cx="36" cy="24" r="5" fill="#FF9DB5"></circle>
+      <circle cx="60" cy="30" r="5" fill="#FF9DB5"></circle>
+      <circle cx="48" cy="14" r="4" fill="#FF9DB5"></circle>
+    </svg>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 17px; color: #343433; line-height: 1.25">Baba's tree is growing</span>
+      <span style="font-size: 13px; color: #6F6D6A; line-height: 1.35">It flowers the day he comes home</span>
+    </div>
+    <button class="press" aria-label="Hear Baba say how many days until he comes home" style="width: 56px; height: 56px; border-radius: 50%; border: 0; background: #FFBE4C; flex: none; display: flex; align-items: center; justify-content: center">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3D2A06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"></path><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"></path></svg>
+    </button>
+  </div>
+
+  <div style="flex: 1; position: relative; display: flex; align-items: center; justify-content: center">
+    <div style="position: absolute; width: 280px; height: 280px; border-radius: 50%; background: #F6F4EF"></div>
+    <svg width="340" height="330" viewBox="0 0 340 330" style="position: relative" role="img" aria-label="Mithu blowing bubbles. The window shows night in Riyadh, where Baba is sleeping">
+      <circle cx="70" cy="62" r="36" fill="#14213D"></circle>
+      <path d="M86 72 A17 17 0 1 1 68 47 a13 13 0 0 0 18 25z" fill="#FFBE4C"></path>
+      <circle cx="50" cy="52" r="2" fill="#FBFAF9"></circle>
+      <circle cx="58" cy="84" r="1.6" fill="#FBFAF9"></circle>
+      <circle cx="88" cy="44" r="1.6" fill="#FBFAF9"></circle>
+      <g class="float">
+      <circle cx="252" cy="70" r="26" fill="none" stroke="#5BBEF8" stroke-width="4"></circle>
+      <circle cx="244" cy="62" r="6" fill="#FFFFFF"></circle>
+      <circle cx="292" cy="118" r="16" fill="none" stroke="#FF9DB5" stroke-width="4"></circle>
+      <circle cx="206" cy="36" r="12" fill="none" stroke="#FFBE4C" stroke-width="4"></circle>
+      <circle cx="300" cy="40" r="9" fill="none" stroke="#34C759" stroke-width="3"></circle>
+      </g>
+      <path d="M30 150 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#FFBE4C"></path>
+      <circle cx="50" cy="250" r="6" fill="#FF5310"></circle>
+      <g transform="translate(64 90)">
+        <line x1="84" y1="172" x2="78" y2="192" stroke="#2B2A28" stroke-width="7" stroke-linecap="round"></line>
+        <line x1="116" y1="172" x2="122" y2="192" stroke="#2B2A28" stroke-width="7" stroke-linecap="round"></line>
+        <ellipse cx="74" cy="196" rx="12" ry="7" fill="#FF5310"></ellipse>
+        <ellipse cx="126" cy="196" rx="12" ry="7" fill="#FF5310"></ellipse>
+        <path d="M90 56 C86 34 102 32 104 50 C108 32 124 38 114 58Z" fill="#26A847"></path>
+        <path d="M100 52 C142 52 152 84 150 120 C148 160 124 180 100 180 C76 180 52 160 50 120 C48 84 58 52 100 52Z" fill="#34C759"></path>
+        <path d="M100 148 C122 148 138 138 146 126 C142 160 124 180 100 180 C76 180 58 160 54 126 C62 138 78 148 100 148Z" fill="#26A847"></path>
+        <circle cx="86" cy="90" r="6" fill="#2B2A28"></circle>
+        <circle cx="116" cy="90" r="6" fill="#2B2A28"></circle>
+        <circle cx="88" cy="88" r="2" fill="#FFFFFF"></circle>
+        <circle cx="118" cy="88" r="2" fill="#FFFFFF"></circle>
+        <circle cx="72" cy="110" r="7" fill="#FF9DB5"></circle>
+        <circle cx="128" cy="110" r="7" fill="#FF9DB5"></circle>
+        <path d="M92 104 L100 122 L108 104Z" fill="#FFBE4C"></path>
+        <path d="M146 112 C160 100 168 80 176 60" stroke="#26A847" stroke-width="13" stroke-linecap="round" fill="none"></path>
+        <line x1="176" y1="60" x2="182" y2="32" stroke="#CA9230" stroke-width="4" stroke-linecap="round"></line>
+        <circle cx="185" cy="20" r="12" fill="none" stroke="#CA9230" stroke-width="4"></circle>
+      </g>
+    </svg>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 15px; color: #343433">Play with Mithu</span>
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px">
+      <a href="#" style="height: 78px; border-radius: 20px; background: #F6F4EF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-size: 12px; font-weight: 500; color: #343433">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 14 C4 6 24 6 24 14Z" fill="#FF5310"></path><rect x="2" y="13" width="24" height="4" rx="2" fill="#C73E0A"></rect><rect x="12" y="4" width="4" height="4" rx="2" fill="#FFBE4C"></rect></svg>
+        Dress up
+      </a>
+      <a href="#" style="height: 78px; border-radius: 20px; background: #F6F4EF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-size: 12px; font-weight: 500; color: #343433">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="11" cy="15" r="8" stroke="#3784F4" stroke-width="2.5"></circle><circle cx="21" cy="7" r="4" stroke="#5BBEF8" stroke-width="2.5"></circle></svg>
+        Bubbles
+      </a>
+      <a href="#" style="height: 78px; border-radius: 20px; background: #F6F4EF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-size: 12px; font-weight: 500; color: #343433">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11" fill="#FFBE4C"></circle><path d="M3 14 h22 M14 3 C8 9 8 19 14 25 M14 3 C20 9 20 19 14 25" stroke="#CA9230" stroke-width="2" fill="none"></path></svg>
+        Ball
+      </a>
+      <a href="#" style="height: 78px; border-radius: 20px; background: #F6F4EF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-size: 12px; font-weight: 500; color: #343433">
+        <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="4" width="8" height="20" rx="4" fill="#34C759" transform="rotate(30 9 14)"></rect><rect x="15" y="4" width="8" height="20" rx="4" fill="#FF9DB5" transform="rotate(-20 19 14)"></rect></svg>
+        Draw
+      </a>
+    </div>
+    <p style="font-size: 12px; color: #6F6D6A; text-align: center">Mithu gets sleepy after about 15 minutes of play</p>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

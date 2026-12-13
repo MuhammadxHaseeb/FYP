@@ -23,6 +23,10 @@ leaning one way.
    evidence, product, commercial model, risks, fieldwork plan, companion (§4.9, Appendix E).
 4. Then whichever area you are working on, below.
 
+**To see the UI:** open [prototype/index.html](prototype/index.html) in a browser and tap through it.
+The same screens live on the design canvas at
+https://claude.ai/artifact/7ukk9oejYgH1R31ZUei6sZ (needs a claude.ai sign-in and a share).
+
 ## Folder map
 
 ```
@@ -40,7 +44,8 @@ fyp/
 │   │   ├── companion-behaviour.md       what the companion does, day in the life (Oct 11)
 │   │   └── spec-and-wireframes-v2.html  65 screens / 13 flows, open in a browser (pre-companion)
 │   ├── design/               LOOK: visual design
-│   │   └── design-system.md             draft v1: colours, fonts, illustration rules (not final)
+│   │   ├── design-system.md             draft v1: colours, fonts, illustration rules (not final)
+│   │   └── critique-2026-12-13.md       design review (24/40) and the 13 fixes
 │   ├── implementation/       HOW: build plans
 │   │   ├── companion-implementation.md  rig, event contract, data model, Rive plan (Oct 11)
 │   │   ├── companion-build-guide.md     earlier step-by-step Claude Code prompts for the pet
@@ -50,6 +55,11 @@ fyp/
 │   │   ├── origin-idea-transnational-parenting.md   original idea doc + evidence + sources (Aug 11)
 │   │   └── pawchi-feature-breakdown.md              the app that inspired the companion
 │   └── _originals/           the .docx files exactly as received (read-only snapshots)
+│
+├── prototype/
+│   ├── index.html            clickable UI prototype: open in any browser (works on phones too)
+│   ├── source/               the 13 screens as exported from the design canvas
+│   └── build.py              rebuilds index.html:  python prototype/build.py prototype/source prototype/index.html
 │
 ├── reference/
 │   ├── README.md             what in here is relevant to this project

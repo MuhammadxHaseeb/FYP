@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Father, story library</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.press{transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.press:active{transform:scale(0.97)}
+@keyframes fade{from{opacity:0}}
+h1,h2,p{margin:0}
+a{color:#E9E6E0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #1C1B1A; padding: 20px; display: flex; flex-direction: column; gap: 16px; font-family: Inter, sans-serif; color: #E9E6E0; overflow: hidden">
+  <div style="display: flex; align-items: center; gap: 12px">
+    <a href="FatherHome.dc.html" aria-label="Back" class="press" style="width: 44px; height: 44px; border-radius: 50%; background: #2A2927; display: flex; align-items: center; justify-content: center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E9E6E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+    </a>
+    <h1 style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.015em; color: #FBFAF9">Stories for Ayesha</h1>
+  </div>
+
+  <p style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: #E9E6E0; margin-top: -4px">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5BBEF8" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg>
+    Every story works without reading. You just say what you see.
+  </p>
+
+  <div style="display: flex; gap: 8px; flex-wrap: wrap">
+    <button style="height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: #FBFAF9; font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; color: #171717">All</button>
+    <button style="height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: #2A2927; font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #E9E6E0">Short</button>
+    <button style="height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: #2A2927; font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #E9E6E0">Bedtime</button>
+    <button style="height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: #2A2927; font-family: Inter, sans-serif; font-weight: 500; font-size: 14px; color: #E9E6E0">Animals</button>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+    <a href="#" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none">
+      <svg width="100%" viewBox="0 0 160 150" role="img" aria-label="Thumbnail: a crow and a clay pot" style="border-radius: 18px; display: block">
+        <rect width="160" height="150" fill="#CFEFFF"></rect><rect y="100" width="160" height="50" fill="#F2DDB0"></rect>
+        <circle cx="128" cy="32" r="16" fill="#FFBE4C"></circle>
+        <path d="M58 82 C52 104 58 126 72 130 L96 130 C110 126 114 104 106 82Z" fill="#D9633B"></path>
+        <rect x="60" y="76" width="46" height="11" rx="5.5" fill="#B24E2B"></rect>
+        <path d="M100 56 C100 44 118 40 128 48 L142 45 L132 54 C132 64 120 70 110 67 C104 65 100 62 100 56Z" fill="#2B2A28"></path>
+      </svg>
+      <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 15px; color: #FBFAF9">The thirsty crow</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #A8A6A2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34C759" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>On phone · 3 min · told</span>
+    </a>
+    <a href="FatherRecord.dc.html" class="press" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none">
+      <svg width="100%" viewBox="0 0 160 150" role="img" aria-label="Thumbnail: a rain drop going home to the river" style="border-radius: 18px; display: block">
+        <rect width="160" height="150" fill="#5BBEF8"></rect>
+        <rect x="24" y="30" width="80" height="26" rx="13" fill="#FFFFFF"></rect><rect x="52" y="20" width="56" height="22" rx="11" fill="#FFFFFF"></rect>
+        <path d="M0 118 C40 104 80 132 160 112 L160 150 L0 150Z" fill="#3784F4"></path>
+        <path d="M80 64 C80 64 66 82 66 90 A14 14 0 0 0 94 90 C94 82 80 64 80 64Z" fill="#FFFFFF"></path>
+        <circle cx="75" cy="88" r="2" fill="#2B2A28"></circle><circle cx="85" cy="88" r="2" fill="#2B2A28"></circle>
+      </svg>
+      <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 15px; color: #FBFAF9">The rain that went home</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #A8A6A2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34C759" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>On phone · 3 min</span>
+    </a>
+    <a href="#" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none">
+      <svg width="100%" viewBox="0 0 160 150" role="img" aria-label="Thumbnail: a small lion trying to roar" style="border-radius: 18px; display: block">
+        <rect width="160" height="150" fill="#F6E3B8"></rect><rect y="112" width="160" height="38" fill="#C9A27A"></rect>
+        <circle cx="80" cy="76" r="38" fill="#CA9230"></circle><circle cx="80" cy="80" r="26" fill="#FFBE4C"></circle>
+        <circle cx="72" cy="76" r="3" fill="#2B2A28"></circle><circle cx="88" cy="76" r="3" fill="#2B2A28"></circle>
+        <ellipse cx="80" cy="90" rx="6" ry="4" fill="#C73E0A"></ellipse>
+      </svg>
+      <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 15px; color: #FBFAF9">The lion who could not roar</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #A8A6A2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A8A6A2" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"></path><circle cx="12" cy="20" r="1"></circle></svg>Needs wifi · 2 min</span>
+    </a>
+    <a href="#" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none">
+      <svg width="100%" viewBox="0 0 160 150" role="img" aria-label="Thumbnail: a boy looking at the moon" style="border-radius: 18px; display: block">
+        <rect width="160" height="150" fill="#14213D"></rect>
+        <path d="M128 52 A22 22 0 1 1 106 28 a17 17 0 0 0 22 24z" fill="#FFBE4C"></path>
+        <circle cx="30" cy="30" r="2" fill="#FBFAF9"></circle><circle cx="60" cy="18" r="1.5" fill="#FBFAF9"></circle><circle cx="80" cy="44" r="1.5" fill="#FBFAF9"></circle>
+        <path d="M0 126 C50 112 110 112 160 126 L160 150 L0 150Z" fill="#2A2927"></path>
+        <circle cx="54" cy="98" r="12" fill="#C98B5A"></circle><path d="M42 120 C42 108 66 108 66 120 L66 126 L42 126Z" fill="#FF5310"></path>
+      </svg>
+      <span style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 15px; color: #FBFAF9">The boy and the moon</span>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #A8A6A2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A8A6A2" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"></path><circle cx="12" cy="20" r="1"></circle></svg>Needs wifi · 4 min · new</span>
+    </a>
+  </div>
+
+  <div style="background: #2A2927; border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px">
+    <div style="display: flex; justify-content: space-between; align-items: center">
+      <span style="font-size: 14px; font-weight: 500; color: #FBFAF9">You've told 3 of 24 stories</span>
+      <span style="font-size: 12px; color: #A8A6A2">New ones every month</span>
+    </div>
+    <div style="height: 8px; border-radius: 999px; background: #1C1B1A; overflow: hidden"><div style="width: 12.5%; height: 8px; border-radius: 999px; background: #FFBE4C"></div></div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

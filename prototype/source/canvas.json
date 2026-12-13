@@ -1,0 +1,165 @@
+{
+"v": 3,
+"createdOnFiles": {
+"v": 1,
+"at": "2026-12-13T18:00:00Z"
+},
+"title": "Reaching Home — UI design v1",
+"launch": {
+"view": "canvas"
+},
+"pages": [],
+"boards": {
+"Main.dc.html": {
+"x": 0,
+"y": 300,
+"w": 390,
+"h": 844,
+"title": "Child · Something from Baba (E.1)",
+"is_interactive": true
+},
+"ChildWatching.dc.html": {
+"x": 470,
+"y": 300,
+"w": 390,
+"h": 844,
+"title": "Child · Watching together (E.2)",
+"is_interactive": true
+},
+"ChildSouvenir.dc.html": {
+"x": 940,
+"y": 300,
+"w": 390,
+"h": 844,
+"title": "Child · After the story (E.3)",
+"is_interactive": true
+},
+"ChildPlay.dc.html": {
+"x": 1410,
+"y": 300,
+"w": 390,
+"h": 844,
+"title": "Child · Nothing new, playing (E.4)",
+"is_interactive": true
+},
+"FatherHome.dc.html": {
+"x": 0,
+"y": 1544,
+"w": 390,
+"h": 844,
+"title": "Father · Home (B.1)",
+"is_interactive": true
+},
+"FatherLibrary.dc.html": {
+"x": 470,
+"y": 1544,
+"w": 390,
+"h": 844,
+"title": "Father · Story library (B.2)",
+"is_interactive": true
+},
+"FatherRecord.dc.html": {
+"x": 940,
+"y": 1544,
+"w": 390,
+"h": 844,
+"title": "Father · Recording a scene (C.2)",
+"is_interactive": true
+},
+"FatherSceneDone.dc.html": {
+"x": 1410,
+"y": 1544,
+"w": 390,
+"h": 844,
+"title": "Father · Scene done: hear, redo, next (C.3)",
+"is_interactive": true
+},
+"FatherReview.dc.html": {
+"x": 1880,
+"y": 1544,
+"w": 390,
+"h": 844,
+"title": "Father · Hear the whole story (C.5)",
+"is_interactive": true
+},
+"FatherSent.dc.html": {
+"x": 2350,
+"y": 1544,
+"w": 390,
+"h": 844,
+"title": "Father · Sent (C.7)",
+"is_interactive": true
+},
+"SetupSide.dc.html": {
+"x": 0,
+"y": 2788,
+"w": 390,
+"h": 844,
+"title": "Setup · Choose your side (A.3)",
+"is_interactive": true
+},
+"SetupCode.dc.html": {
+"x": 470,
+"y": 2788,
+"w": 390,
+"h": 844,
+"title": "Setup · Family code (A.4)",
+"is_interactive": true
+},
+"FatherQueued.dc.html": {
+"x": 940,
+"y": 2788,
+"w": 390,
+"h": 844,
+"title": "Father · Saved, waiting for wifi (C.6)",
+"is_interactive": true
+}
+},
+"order": [
+"Main.dc.html",
+"ChildWatching.dc.html",
+"ChildSouvenir.dc.html",
+"ChildPlay.dc.html",
+"FatherHome.dc.html",
+"FatherLibrary.dc.html",
+"FatherRecord.dc.html",
+"FatherSceneDone.dc.html",
+"FatherReview.dc.html",
+"FatherSent.dc.html",
+"SetupSide.dc.html",
+"SetupCode.dc.html",
+"FatherQueued.dc.html"
+],
+"notes": {
+"rowChild": {
+"x": 0,
+"y": 0,
+"text": "The child's side",
+"kind": "title1",
+"maxW": 1800
+},
+"rowFather": {
+"x": 0,
+"y": 1244,
+"text": "The father's side",
+"kind": "title1",
+"maxW": 2740
+},
+"rowSetup": {
+"x": 0,
+"y": 2488,
+"text": "First run, and no wifi",
+"kind": "title1",
+"maxW": 1330
+},
+"about": {
+"x": 1960,
+"y": 300,
+"w": 420,
+"size": "m",
+"fill": "gray",
+"text": "Reaching Home: UI design v1 (draft, not final)\n\nTap through it: press Play on \"Setup · Choose your side\". Father: setup, home, library, record, scene done (tap Next up to scene 6), hear it, send. Child: tap Mithu, the story plays and ends, see Mithu's gift.\n\nKey screens of both sides of the app. Revised after a design critique (24/40): all 13 findings fixed; see docs/design/critique-2026-12-13.md.\n\nChild's side: light and bright. Mithu the parrot (the companion) brings everything from Baba; she taps Mithu to open it.\n\nFather's side: dark, because he uses it around 11 pm after a shift, often in a shared room. Every scene can be heard back and redone before sending.\n\nLanguage follows the phone (Urdu, Punjabi or English); shown in English for review.\n\nCodes like E.1 and B.1 match spec-and-wireframes-v2."
+}
+},
+"designSystems": []
+}

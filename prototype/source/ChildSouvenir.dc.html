@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Child, after the story</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.press{transition:transform 120ms cubic-bezier(0.23,1,0.32,1)}
+.press:active{transform:scale(0.97)}
+@keyframes fade{from{opacity:0}}
+.pop{animation:pop 320ms cubic-bezier(0.23,1,0.32,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0.92)}}
+.drop{animation:drop 420ms cubic-bezier(0.23,1,0.32,1) 280ms both}
+@keyframes drop{from{opacity:0;transform:translateY(-28px)}}
+@media (prefers-reduced-motion: reduce){.pop,.drop{animation-name:fade}}
+h1,h2,p{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFFFFF; padding: 20px 20px 28px; display: flex; flex-direction: column; font-family: Inter, sans-serif; color: #474645; overflow: hidden">
+  <div style="display: flex; justify-content: flex-end">
+    <a href="ChildPlay.dc.html" aria-label="Close" class="press" style="width: 44px; height: 44px; border-radius: 50%; background: #F6F4EF; display: flex; align-items: center; justify-content: center">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#343433" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+    </a>
+  </div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px">
+    <div style="position: relative; width: 300px; height: 300px">
+      <div style="position: absolute; inset: 24px; border-radius: 50%; background: #F6F4EF"></div>
+      <svg class="pop" width="300" height="300" viewBox="0 0 300 300" style="position: absolute; inset: 0" aria-hidden="true">
+        <path d="M40 60 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" fill="#FFBE4C"></path>
+        <path d="M256 52 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z" fill="#FF5310"></path>
+        <path d="M264 220 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#3784F4"></path>
+        <circle cx="30" cy="200" r="6" fill="#34C759"></circle>
+        <circle cx="236" cy="268" r="5" fill="#FFBE4C"></circle>
+        <rect x="60" y="250" width="10" height="10" rx="2" fill="#FF5310" transform="rotate(20 65 255)"></rect>
+        <rect x="222" y="120" width="10" height="10" rx="2" fill="#34C759" transform="rotate(-15 227 125)"></rect>
+        <g transform="translate(50 64)">
+          <line x1="84" y1="172" x2="78" y2="192" stroke="#2B2A28" stroke-width="7" stroke-linecap="round"></line>
+          <line x1="116" y1="172" x2="122" y2="192" stroke="#2B2A28" stroke-width="7" stroke-linecap="round"></line>
+          <ellipse cx="74" cy="196" rx="12" ry="7" fill="#FF5310"></ellipse>
+          <ellipse cx="126" cy="196" rx="12" ry="7" fill="#FF5310"></ellipse>
+          <path d="M100 52 C142 52 152 84 150 120 C148 160 124 180 100 180 C76 180 52 160 50 120 C48 84 58 52 100 52Z" fill="#34C759"></path>
+          <path d="M100 148 C122 148 138 138 146 126 C142 160 124 180 100 180 C76 180 58 160 54 126 C62 138 78 148 100 148Z" fill="#26A847"></path>
+          <path d="M90 58 C86 36 102 34 104 52 C108 34 124 40 114 60Z" fill="#26A847"></path>
+          <path d="M78 94 q7 -8 14 0" stroke="#2B2A28" stroke-width="4" fill="none" stroke-linecap="round"></path>
+          <path d="M108 94 q7 -8 14 0" stroke="#2B2A28" stroke-width="4" fill="none" stroke-linecap="round"></path>
+          <circle cx="72" cy="112" r="7" fill="#FF9DB5"></circle>
+          <circle cx="128" cy="112" r="7" fill="#FF9DB5"></circle>
+          <path d="M92 106 L100 126 L108 106Z" fill="#FFBE4C"></path>
+          <path d="M96 114 L100 126 L104 114Z" fill="#CA9230"></path>
+          <path d="M54 114 C40 104 40 90 50 84" stroke="#26A847" stroke-width="13" stroke-linecap="round" fill="none"></path>
+          <path d="M146 114 C160 104 160 90 150 84" stroke="#26A847" stroke-width="13" stroke-linecap="round" fill="none"></path>
+          <path d="M36 74 l-10 -6 M40 66 l-6 -10" stroke="#CA9230" stroke-width="3.5" stroke-linecap="round"></path>
+          <g class="drop"><g transform="translate(134 30)">
+            <path d="M8 4 h20 l-2 6 h-16z" fill="#B24E2B"></path>
+            <path d="M5 10 C2 26 8 40 18 40 C28 40 34 26 31 10Z" fill="#D9633B"></path>
+            <path d="M6 24 C12 30 24 30 30 24 C29 34 24 40 18 40 C12 40 7 34 6 24Z" fill="#B24E2B"></path>
+          </g>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center">
+      <h1 style="font-family: Figtree, sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em; color: #343433">Mithu got a little clay pot!</h1>
+      <p style="font-size: 15px; color: #6F6D6A">A gift from Baba's story. It's on the shelf now.</p>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 12px">
+    <a href="#" class="press" style="height: 64px; border-radius: 999px; background: #FFBE4C; display: flex; align-items: center; justify-content: center; gap: 12px; text-decoration: none; font-family: Figtree, sans-serif; font-weight: 600; font-size: 18px; color: #3D2A06">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3D2A06" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg>
+      Tell Baba something back
+    </a>
+    <a href="ChildWatching.dc.html" class="press" style="height: 56px; border-radius: 999px; background: #F6F4EF; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-family: Inter, sans-serif; font-weight: 500; font-size: 16px; color: #343433">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#343433" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8"></path><path d="M4 4v4h4"></path></svg>
+      Watch it again
+    </a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
