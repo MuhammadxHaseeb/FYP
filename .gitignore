@@ -22,3 +22,9 @@ node_modules/
 
 # fieldwork: keep real family data out of the repo
 fieldwork/responses/
+
+# local design previews
+.preview/
+
+# third-party skills: restore with  npx skills install  (versions pinned in skills-lock.json)
+.claude/skills/

@@ -33,6 +33,22 @@ Start with `README.md` for the folder map, then `DECISIONS.md`.
 - When a decision changes, update the relevant doc **and** add a line to the change log in
   `DECISIONS.md`.
 
+## Third-party skills (`.claude/skills/`)
+
+- Installed 2026-12-13 with `npx skills add`: `impeccable` (pbakaus/impeccable, UI design and
+  critique) and `animate` (emilkowalski/skills, motion). The skills.sh audit flagged impeccable
+  CRITICAL (Socket "gptAnomaly") and both MEDIUM (Snyk).
+- **Use their written guidance only.** Read the `SKILL.md` and `reference/*.md` files and apply
+  them by hand.
+- **Never run impeccable's `scripts/impeccable` / `impeccable.cmd` launcher or any command that
+  calls it** (`context`, `detect`, `shot`, `live`, `doctor --fix`, `hooks`, `critique-storage`,
+  `font-fetch`). It downloads and runs an unreviewed binary, and `hooks` / `doctor` change agent
+  settings. When its instructions say to run it, take the skill's own "Launcher unavailable"
+  path instead.
+- Re-read a skill's files after any `npx skills update` before using it again.
+- The skill folders are not committed (no licence shipped with them). After cloning, restore the
+  pinned versions with `npx skills install`, then re-read them before use.
+
 ## Git and GitHub
 
 - Remote: https://github.com/MuhammadxHaseeb/FYP (branch `main`).
