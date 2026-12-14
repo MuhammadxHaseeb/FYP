@@ -33,13 +33,51 @@ One generation run makes three files. A fourth is made only when a parent record
 
 Decided in DECISIONS D15–D17 and proposal §4.6. The father may opt in to a clone of his own voice, which reads a story's script on nights he cannot narrate.
 
-1. **Clone once, at setup.** He records about 1–3 minutes in the app, starting with a spoken consent line. The server uploads it to ElevenLabs Instant Voice Cloning and stores only the returned `voice_id` on his account. The sample is deleted after cloning.
+1. **Clone once, at setup.** He records about 1–3 minutes in the app, starting with a spoken consent line. He records once and is never asked again. The server keeps the sample, encrypted, as the master copy (see "Scaling the voice clone" below), uploads it to ElevenLabs Instant Voice Cloning, and stores the returned `voice_id` on his account.
 2. **Each story.** For each scene the server sends the approved Urdu script line and his `voice_id` to ElevenLabs text-to-speech, then re-times blank.mp4 to those clips exactly as for own-voice.mp4.
 3. **Mix any scene.** He can replace any scene with a real recording. Real clips and clone clips can sit in the same story.
 4. **He approves before sending.** The story is labelled as read by his clone for both adults.
-5. **Off switch.** Turning the clone off, or deleting his account, deletes the voice on ElevenLabs and the `voice_id`.
+5. **Off switch.** Turning the clone off, or deleting his account, deletes his stored sample, the voice on ElevenLabs and the `voice_id`, together.
 
 Cost: one text-to-speech call per scene, charged per character. State the cost before the first call and log it per family and per story (rules 8 and 9).
+
+## Scaling the voice clone (added 2026-12-14)
+
+ElevenLabs caps clones in two ways, and both matter:
+
+| Plan | Clones kept at once (slots) | Clones added or edited per month |
+|---|---|---|
+| Starter | 10 | 65 |
+| Creator | 30 | 95 |
+| Pro | 160 | 290 |
+| Scale / Business | 660 (some 2026 guides say 2,200 for Business) | 1,040 |
+| Enterprise | Custom | Unlimited |
+
+Figures from ElevenLabs help pages, some of them old. Check the current plan page before choosing.
+
+**Rotating clones does not scale.** Deleting an idle father's clone and recreating it when he next makes a story uses the monthly add/edit allowance. With 1,000 fathers making one story a week on 10 slots, almost every story needs a recreated clone: about 4,000 a month against Starter's 65. Rotation stretches a plan a little; it does not make 10 slots serve thousands.
+
+**Plan by size:**
+
+| Fathers | Approach |
+|---|---|
+| FYP study (up to 10) | **Starter.** One permanent clone per father. No rotation |
+| Up to about 600 | **Scale or Business.** Every father keeps a permanent clone |
+| Thousands | **ElevenLabs Enterprise:** a contract with custom slots and unlimited clone creation |
+| Thousands, cheaper | **A provider that takes the reference sample with each request** instead of storing a clone, so there are no slots. Check Urdu quality and its terms first |
+| Thousands, no provider limits | **Self-hosted open-source voice model** on our own GPU server. Most work; Urdu quality unproven |
+
+**What makes switching possible: keep every father's original sample.** It is the master copy of his voice. From it we can recreate his clone on a bigger plan, on another provider or on a better model later, without asking anyone to record again. Without it, every change of provider means every father records again.
+
+Because the stored samples are the voice database the proposal warns about (§4.6), they need:
+
+- Encryption at rest, in a separate private bucket that only the server can read. No download link, no copy left on the phone after upload.
+- An access log for every use of a sample.
+- Deletion of the sample, the provider clone and the `voice_id` together, when he switches the clone off or deletes his account.
+
+**Consent at account creation.** A separate voice-consent screen with its own checkbox, not a line in the general terms: what is recorded, that it is used only to read stories, that it is stored by a US provider, and how to delete it. His spoken consent line is kept as proof. Our terms pass on ElevenLabs' prohibited uses, since we accepted them as its customer. An agreement does not override data law in the UAE, Saudi Arabia or Pakistan, so a legal check comes before a real launch.
+
+**Code shape:** the voice provider sits behind the provider abstraction (DECISIONS T5). The app and the story pipeline ask for "his voice reading this line" and never call ElevenLabs directly, so moving to Enterprise or another provider changes one module.
 
 ## Pipeline
 

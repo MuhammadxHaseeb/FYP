@@ -411,7 +411,7 @@ Version 3.0 banned every generated voice. That rule made his narration the whole
 
     —   He approves every clone-narrated story before it is sent, like every generated video (§4.3).
 
-    —   The voice model lives with the voice provider, referenced by an ID that only the server holds. The app never holds the provider key. Deleting his account, or switching the clone off, deletes the voice model.
+    —   The voice model lives with the voice provider, referenced by an ID that only the server holds. His original sample is kept encrypted on our server, readable only by the server, so he never records twice. The app never holds the provider key. Deleting his account, or switching the clone off, deletes the sample and the voice model.
 
     —   No audio of the child is ever used to make a voice. If her speech goes to a speech-recognition service, it is for transcription only.
 
@@ -426,6 +426,8 @@ Version 3.0 banned every generated voice. That rule made his narration the whole
 —   **Who is told, and how.** The adults see a label. Whether and how the child is told is undecided.
 
 —   **Keepsake exports.** Whether clone-narrated stories can leave the app at all.
+
+—   **Scale.** The voice provider caps how many clones are kept and created: ElevenLabs Starter allows 10 kept and 65 created a month, enough for the study but not for thousands of fathers. The plan is Starter for the study, then an enterprise contract, a provider with no stored clones, or a self-hosted model. Each father’s original sample is kept, encrypted, so the switch never asks him to record again. Details in Story Video Pipeline v2.
 
 ## 4.7  Not building
 

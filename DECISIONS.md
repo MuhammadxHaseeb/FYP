@@ -72,7 +72,7 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 | D13 | Public-domain or original stories only; no licensed characters | Strong | SPEC §05, SVP2 |
 | D14 | No text inside generated images (OCR check fails the scene) | Strong | SPEC §05, SVP2 |
 | D15 | **Father's voice clone.** He may opt in at setup (short sample, consent in his own voice). On nights he can't narrate, his clone reads the story's script. He hears it before sending, can redo any scene for real, can switch it off or delete it | Leaning (decided 2026-12-14) | Owner, P §4.6 |
-| D16 | Clone limits: father only; story scripts from the library only (no free text, messages, countdown or companion lines); he approves every clone-narrated story; labelled for both adults; voice model deleted with his account; no audio of the child is ever used to make a voice | Strong | P §4.6 |
+| D16 | Clone limits: father only; story scripts from the library only (no free text, messages, countdown or companion lines); he approves every clone-narrated story; labelled for both adults; his stored sample, voice model and `voice_id` deleted together with his account; separate voice-consent screen at account creation; no audio of the child is ever used to make a voice | Strong | P §4.6 |
 | D17 | Open around the clone: Urdu/Punjabi quality; does the child value it the same (Q10); cost and which tier pays; whether the child is told; keepsake exports of clone-narrated stories | Open | P §4.6, Q10 |
 
 ## Companion
@@ -112,6 +112,7 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 | T9 | Never retry a 4xx from Gemini / ElevenLabs | Strong | SVP2, reference LESSONS |
 | T10 | Visual style: family.co-inspired (Figtree + Inter, warm neutrals, two-tone flat illustrations). Urdu script Naskh vs Nastaliq undecided | Open (draft v1; final UI still to be designed) | design-system.md |
 | T11 | Voice cloning provider: ElevenLabs Instant Voice Cloning (about 1–3 min sample, one `voice_id` per father, reused for every story). Called only from the server; the key never reaches the app. Professional Voice Cloning (30+ min of audio) is too much to ask of fathers | Leaning (test on the owner's voice in Urdu first) | Owner |
+| T12 | Voice clone scaling: Starter (10 slots, 65 clone adds/edits a month) for the FYP, one permanent clone per father. Rotating clones does not scale. Thousands of fathers need ElevenLabs Enterprise, a provider that takes the sample per request, or a self-hosted model. Every father's original sample is kept, encrypted, server-only, so we can switch without anyone recording again | Leaning | Owner, SVP2 "Scaling the voice clone" |
 
 ## Research / FYP
 
@@ -132,6 +133,7 @@ Add a line whenever a decision changes. Newest first.
 
 | Date | Change | Why |
 |---|---|---|
+| 2026-12-14 | T12 added: voice clone scaling plan (Starter for the FYP; Enterprise, a per-request provider or self-hosting for thousands). Father's sample now kept encrypted as the master copy instead of deleted after cloning. D16 extended with consent screen | ElevenLabs caps both clone slots (10 on Starter) and clone adds per month (65 on Starter) |
 | 2026-12-14 | Voice rule changed: the father may opt in to a clone of his own voice to narrate stories (D15, D16, D17, T11). D7 narrowed. Conflict 1 partly settled. Proposal §4.6, §4.7, Q10 and the other docs updated | Owner's decision, to save fathers time. Lowers risk Q3 ("will he narrate more than once?") |
 | 2026-12-13 | Design system draft v1 (`docs/design/design-system.md`), styled after the family.co hero. A starting point; the final UI will replace it | Owner liked family.co's fonts, colours and illustrations |
 | 2026-12-13 | T1: app framework set to Flutter | Owner's choice; Rive Flutter runtime available |

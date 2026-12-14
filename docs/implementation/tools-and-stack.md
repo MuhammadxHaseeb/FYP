@@ -67,7 +67,8 @@ Both plans share one set of accounts. Key handling rule: no TTS-capable key ever
 | Claude Code subscription | Companion prototype; video beats drafting | Build tool, not a runtime dependency |
 | Anthropic API key | Manifest, beats, safety pass, vision check | Per-call cost logged per family and video |
 | Gemini API key | All generated images | The main per-video cost |
-| ElevenLabs account | Sound effects, music, and the father's voice clone | Starter plan or above for Instant Voice Cloning; check current price before signing up. Server-side only |
+| ElevenLabs account | Sound effects, music, and the father's voice clone | Starter for the FYP (10 clone slots, 65 clone adds a month). Thousands of fathers need Enterprise or another approach: see the scaling plan in Story Video Pipeline v2 and DECISIONS T12. Server-side only |
+| Encrypted voice-sample storage (unnamed) | Father's voice clone | His original sample, kept as the master copy so the clone can be recreated on any plan or provider. Private bucket, server-only, access logged, deleted with his account |
 | Speech-recognition provider key | Custom videos | Pending model choice |
 | Rive account | Production companion art | Designer's tool |
 | Existing Mall repo (Node.js, Remotion, ffmpeg) | Prototype videos; keepsake exports | Strip voice and caption stages |
@@ -100,5 +101,6 @@ Before fieldwork you need only what you already have; everything new waits until
 - ☐ OCR tool and vision-LLM check
 - ☐ Job queue, storage, sync backend and push notifications for the father's app
 - ☐ Server-side weekly cap and per-call cost log
+- ☐ Voice-clone plan sized to the number of fathers (DECISIONS T12), encrypted sample storage, and a legal check on storing voices abroad
 
 **Never in production:** cloning anyone's voice but the father's, the clone saying anything but an approved story script, voice changing, any TTS library or key in the app, captions or on-screen text.
