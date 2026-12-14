@@ -240,6 +240,11 @@ effort and her benefit, not his. If she has to do work with nothing in it for he
 
 ### AI voice cloning of the father — permanently rejected
 
+> **Superseded on 2026-12-14.** The owner decided to let the father opt in to a clone of his own
+> voice, to save him time (proposal §4.6, `DECISIONS.md` D15–D17). This section is kept as written:
+> its three reasons are the risks the new limits have to answer. Reason 2 (he stops recording for
+> real) is now open question Q10.
+
 Three reasons, the third decisive:
 
 1. **It destroys what's being sold.** The value isn't a voice shaped like his. It's that he sat

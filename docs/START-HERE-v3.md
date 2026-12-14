@@ -97,7 +97,7 @@ her recording drives a short animated video he watches after his shift.
 | Story Video Pipeline (Claude doc) | How templates and generated videos get built, adapted from the Mall pipeline | ✅ Primary |
 | Companion Implementation (Claude doc) | How the companion gets built: rig, events, runtime, Claude Code prompts | ✅ Primary |
 | `Reaching-Home-Proposal.docx` | 17pp full proposal — **describes the v1.0 product** | ❌ Retire |
-| `idea-transnational-parenting.md` | Original working doc. Only file with the full voice-cloning rejection and funding analysis | ✅ Keep |
+| `idea-transnational-parenting.md` | Original working doc. Only file with the full voice-cloning rejection (since reversed for the father's own voice, 2026-12-14) and funding analysis | ✅ Keep |
 
 **Download all of these before deleting the chat.** They are not stored anywhere else.
 
@@ -105,7 +105,15 @@ her recording drives a short animated video he watches after his shift.
 
 ## Decisions that are settled — don't reopen without new evidence
 
-### 1. No generated human voice, ever
+### 1. The voice rule (changed 2026-12-14)
+
+**Changed by the owner on 14 December 2026.** The father may now opt in to a **clone of his own
+voice**, which reads a story's script on nights he cannot narrate. He hears it before sending, can
+redo any scene for real, and can switch it off or delete it. The child's voice, and everyone
+else's, is still never cloned or synthesised. The limits (father only, approved story scripts only,
+labelled, deleted with his account) are in proposal §4.6 and `DECISIONS.md` D15–D17.
+
+The original rule, kept below because its three reasons are what those limits answer:
 
 Generated pictures, music, sound effects, scene direction and story text are all fine. **Voices are
 not** — not the father's, not the child's, not "cleaned up," not "smoothed." The reasons:
@@ -154,7 +162,8 @@ Decided with the companion in v3.0. Same status as the rules above.
 1. **It only ever gets happier.** No hunger, needs or stats that drop. With nothing new for two
    weeks, it plays contentedly. A companion that waits forlornly puts his absence on display daily.
 2. **It never speaks words.** Non-verbal sounds only. A talking companion is a generated voice and
-   competes with Baba. His is the only voice that speaks in the app.
+   competes with Baba. His is the only voice that speaks in the app, and his voice clone is never
+   used for the companion.
 3. **It asks nothing of the adult at home.** No reminders, no feeding, no tasks.
 4. **It steps aside when Baba speaks.** Still and quiet while his story plays.
 5. **It celebrates her sending as much as her receiving.**
@@ -304,8 +313,8 @@ adult at home keep playing it without being reminded?
 A working Claude → Remotion pipeline, with Gemini for images and ElevenLabs for reference audio,
 has produced a VOX-style animated children's explainer (the water cycle). **This proves the
 template pipeline is feasible.** Note that the ElevenLabs track was a stand-in to show what a good
-narration sounds like — it is not the product, and per the no-generated-voices rule it never ships
-to a family.
+narration sounds like — it is not the product, and a stock narrator never ships to a family (the
+only generated voice allowed is the father's own clone; see rule 1).
 
 Open question on that: showing a father a polished AI narration before he records may set a bar he
 feels he can't meet. Consider priming him with the music-only pass instead, so the last thing in

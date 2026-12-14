@@ -11,7 +11,7 @@ Reaching Home needs about eight named tools, most of which already exist in the 
 - **Already in hand:** Claude Code, Gemini image generation, Remotion, ElevenLabs sound effects and music, ffmpeg, a browser for SVG prototypes.
 - **New, named in the plans:** Rive (production companion renderer), with Lottie as the fallback.
 - **Still to choose:** the app framework, a speech-recognition model, an OCR tool, a job queue, and storage.
-- **Banned outright:** any text-to-speech, voice cloning or voice changing, anywhere in production.
+- **Voice (changed 2026-12-14):** the father's own opt-in voice clone is allowed, via ElevenLabs Instant Voice Cloning on the server (DECISIONS D15, T11). Still banned: cloning anyone else, a stock narrator in his place (open, Conflict 1), voice changing, and any text-to-speech library in the app.
 
 Tools marked suggestion below are not named in the plans; they are common options to evaluate.
 
@@ -39,7 +39,7 @@ One non-tool dependency: a designer will likely be needed to make the production
 
 ## Story video pipeline
 
-The video side reuses the Mall stack minus ElevenLabs TTS, and adds speech recognition, OCR and a vision check. Rendering moves onto the phone, so Remotion is kept only for the prototype and keepsake exports.
+The video side reuses the Mall stack, with ElevenLabs text-to-speech kept only for the father's own voice clone, and adds speech recognition, OCR and a vision check. Rendering moves onto the phone, so Remotion is kept only for the prototype and keepsake exports.
 
 | Tool | Templates | Custom videos | Notes |
 |---|---|---|---|
@@ -49,7 +49,8 @@ The video side reuses the Mall stack minus ElevenLabs TTS, and adds speech recog
 | OCR (suggestion: Tesseract or Google Cloud Vision) | Every image; any letters fail the scene | Every image | No on-screen text ever |
 | Speech recognition with word timings | — | Urdu/Punjabi code-mixed with English, from a 4-year-old | Unchosen; test on real recordings (suggestion: Whisper large-v3, Google Chirp, ElevenLabs Scribe). A person transcribes in the prototype |
 | Audio cleanup (suggestion: ffmpeg afftdn + loudnorm, or RNNoise) | — | Denoise and normalise her recording only | Never change words, pitch or speed |
-| ElevenLabs sound effects + music | Loopable music bed; per-scene effects | Reuses the shared library | TTS call removed; TTS key kept out of production |
+| ElevenLabs sound effects + music | Loopable music bed; per-scene effects | Reuses the shared library | Carried over from Mall |
+| ElevenLabs Instant Voice Cloning + text-to-speech | His clone reads each scene's Urdu script, when he chooses it | — | Server only; one `voice_id` per father; per-character cost logged per story. Test Urdu quality on the owner's voice first (added 2026-12-14) |
 | ffmpeg | Encoding assets (.webp, .ogg, Opus) | Encoding; prototype mixing | Carried over from Mall |
 | Remotion (.tsx) | Music-only mp4 for the questionnaire | Prototype mp4 in fieldwork weeks 2–3 | No server render in production; keepsake exports later |
 | On-phone player (native animation + audio) | Ken Burns per scene, music ducked under Baba's voice | Same player, scene length from her audio | Replaces server rendering |
@@ -59,14 +60,14 @@ The video side reuses the Mall stack minus ElevenLabs TTS, and adds speech recog
 
 ## Shared infrastructure, accounts and keys
 
-Both plans share one set of accounts; the only key handling rule is that no TTS-capable key reaches production.
+Both plans share one set of accounts. Key handling rule: no TTS-capable key ever reaches the app. The ElevenLabs key lives on the server, which only ever voices approved story scripts.
 
 | Item | Used by | Note |
 |---|---|---|
 | Claude Code subscription | Companion prototype; video beats drafting | Build tool, not a runtime dependency |
 | Anthropic API key | Manifest, beats, safety pass, vision check | Per-call cost logged per family and video |
 | Gemini API key | All generated images | The main per-video cost |
-| ElevenLabs account | Sound effects and music only | Remove the TTS code path from production |
+| ElevenLabs account | Sound effects, music, and the father's voice clone | Starter plan or above for Instant Voice Cloning; check current price before signing up. Server-side only |
 | Speech-recognition provider key | Custom videos | Pending model choice |
 | Rive account | Production companion art | Designer's tool |
 | Existing Mall repo (Node.js, Remotion, ffmpeg) | Prototype videos; keepsake exports | Strip voice and caption stages |
@@ -82,7 +83,8 @@ Before fieldwork you need only what you already have; everything new waits until
 
 - ☐ Claude Code, set up with CLAUDE.md and the three spec files
 - ☐ Browser preview for the SVG companion (Prompts 1–4)
-- ☐ Mall repo with voice and captions removed: Gemini, Remotion, ElevenLabs sound effects and music, ffmpeg
+- ☐ Mall repo with captions removed: Gemini, Remotion, ElevenLabs sound effects and music, ffmpeg
+- ☐ Clone test: clone the owner's own voice (ElevenLabs Instant Voice Cloning) and have it read one Urdu story script. State the cost first
 - ☐ One budget Android phone with 2 GB RAM
 
 **Fieldwork weeks 2–3**
@@ -99,4 +101,4 @@ Before fieldwork you need only what you already have; everything new waits until
 - ☐ Job queue, storage, sync backend and push notifications for the father's app
 - ☐ Server-side weekly cap and per-call cost log
 
-**Never in production:** text-to-speech, voice cloning or changing, any TTS library in the app, captions or on-screen text.
+**Never in production:** cloning anyone's voice but the father's, the clone saying anything but an approved story script, voice changing, any TTS library or key in the app, captions or on-screen text.

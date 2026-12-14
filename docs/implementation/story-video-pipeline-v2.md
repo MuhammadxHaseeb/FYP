@@ -27,6 +27,19 @@ One generation run makes three files. A fourth is made only when a parent record
 | blank.mp4 | Pictures, music, sound effects. No voice, no captions | The base a parent records over |
 | scenes.json | Each scene's start, end and narration text | Timing, and the script shown while recording |
 | own-voice.mp4 | blank.mp4 re-timed to the parent's clips, their voice, music ducked under it | The re-voiced version |
+| clone-voice.mp4 | blank.mp4 re-timed to the father's **voice clone** reading the scene script, music ducked under it | When he chooses "let my voice read it" (added 2026-12-14) |
+
+## Father's voice clone (added 2026-12-14)
+
+Decided in DECISIONS D15–D17 and proposal §4.6. The father may opt in to a clone of his own voice, which reads a story's script on nights he cannot narrate.
+
+1. **Clone once, at setup.** He records about 1–3 minutes in the app, starting with a spoken consent line. The server uploads it to ElevenLabs Instant Voice Cloning and stores only the returned `voice_id` on his account. The sample is deleted after cloning.
+2. **Each story.** For each scene the server sends the approved Urdu script line and his `voice_id` to ElevenLabs text-to-speech, then re-times blank.mp4 to those clips exactly as for own-voice.mp4.
+3. **Mix any scene.** He can replace any scene with a real recording. Real clips and clone clips can sit in the same story.
+4. **He approves before sending.** The story is labelled as read by his clone for both adults.
+5. **Off switch.** Turning the clone off, or deleting his account, deletes the voice on ElevenLabs and the `voice_id`.
+
+Cost: one text-to-speech call per scene, charged per character. State the cost before the first call and log it per family and per story (rules 8 and 9).
 
 ## Pipeline
 
@@ -81,7 +94,7 @@ scenes.json is written after the AI narration is generated, so its times are rea
 Each rule is a check a build can fail on, so the pipeline does not drift.
 
 1. **Never alter a family member's recording** beyond denoise, normalise and encode. No pitch, speed or voice changing.
-2. **No voice cloning of family members.** The AI narrator is a stock or designed voice.
+2. **No voice cloning of family members except the father's own, opt-in clone** (D15). Never the child's voice; no audio of the child is ever used to make a voice. The clone only reads approved story scripts from the library: no free text, messages, countdown or companion lines. Whether a stock AI narrator ships at all is still open (DECISIONS, Conflict 1).
 3. **No captions over a real person's voice.** Captions appear only on full.mp4.
 4. **No text inside images.** Prompts forbid it, and an OCR pass fails any scene with detected letters.
 5. **No likeness of real people.** Characters are cartoons; a family's photos never go to an image model.
@@ -90,6 +103,7 @@ Each rule is a check a build can fail on, so the pipeline does not drift.
 8. **Approval before any paid call.** The script is approved before images and voice are generated, with the cost stated.
 9. **Spend logged per family and per video** from day one.
 10. **Never retry a 4xx** from Gemini or ElevenLabs; a retry re-uploads the whole request against a quota that cannot clear.
+11. **The voice provider key and `voice_id`s stay on the server.** The app never calls ElevenLabs directly, and there is no endpoint that speaks arbitrary text in a father's voice.
 
 ## What to reuse from the existing repo
 
@@ -116,11 +130,14 @@ The first story can be made by hand with the existing repo today; automation com
 3. **Automate story generation** in the app: premise in, full.mp4 + blank.mp4 + scenes.json out, with the approval gate.
 4. **Build the in-app recorder:** scene-by-scene capture, retake, playback.
 5. **Automate the re-time and mix** to produce own-voice.mp4.
-6. **Later:** speech-to-text captions for own-voice videos, if recognition quality allows.
+6. **Clone test by hand.** Clone the owner's own voice with ElevenLabs Instant Voice Cloning, have it read one story's Urdu script, and compare it with a real recording of the same scenes. Go on only if it sounds like him in Urdu.
+7. **Automate clone-voice.mp4:** consent and sample capture at setup, per-scene text-to-speech, the same re-time and mix as step 5, and the off switch.
+8. **Later:** speech-to-text captions for own-voice videos, if recognition quality allows.
 
 ## Open questions
 
-- ☐ **Does the proposal allow AI voice?** v1 followed proposal §4.6, which bans generated voice. Confirm §4.6 is updated before building v2.
+- ☐ **Does the proposal allow AI voice?** Partly answered 2026-12-14: §4.6 now allows the father's own voice clone. A **stock** AI narrator in full.mp4 is still undecided (DECISIONS, Conflict 1).
+- ☐ **Does the clone work in Urdu and Punjabi?** Test on the owner's voice first (build step 6).
 - ☐ **Vertical or horizontal?** The Mall pipeline is 1080×1920; children often hold the phone sideways.
 - ☐ **How long is a story?** The pipeline targets 25–60 s; bedtime stories may want 3–5 min, which multiplies image and voice cost.
 - ☐ **Where does the re-render run** for own-voice videos: server Remotion, or playback on the phone?

@@ -2,7 +2,8 @@
 
 An asynchronous app that lets a father working in the Gulf *do something* with his young child
 at home, instead of a video call she drops out of after ninety seconds. He picks a short animated
-story and narrates it in his own voice; she watches whenever she likes and can send one back. A
+story and narrates it in his own voice (or, on busy nights, lets a clone of his voice read
+it); she watches whenever she likes and can send one back. A
 small animated companion on her screen carries everything between them.
 
 **Status (13 Dec 2026):** design and planning only. Nothing is built, and no families have been
@@ -49,7 +50,7 @@ fyp/
 │   ├── implementation/       HOW: build plans
 │   │   ├── companion-implementation.md  rig, event contract, data model, Rive plan (Oct 11)
 │   │   ├── companion-build-guide.md     earlier step-by-step Claude Code prompts for the pet
-│   │   ├── story-video-pipeline-v2.md   story generation + own-voice path (Dec 13, newest)
+│   │   ├── story-video-pipeline-v2.md   story generation, own-voice and voice-clone paths
 │   │   └── tools-and-stack.md           every tool needed, by phase (Oct 11)
 │   ├── research/             background
 │   │   ├── origin-idea-transnational-parenting.md   original idea doc + evidence + sources (Aug 11)

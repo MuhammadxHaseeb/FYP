@@ -285,11 +285,13 @@ Worth stating plainly, because “nobody has got round to it” is a bad reason 
 
 # 4.  The Product
 
-**Status: 4.1–4.2 settled. 4.3–4.4 open. 4.5–4.7 settled. 4.8 open. 4.9 open, new in version 3.0.**
+**Status: 4.1–4.2 settled. 4.3–4.4 open. 4.5 and 4.7 settled. 4.6 changed on 14 December 2026 (father’s voice clone). 4.8 open. 4.9 open, new in version 3.0.**
 
 ## 4.1  The core loop
 
 **He picks a story. He watches it once so he knows what happens. He plays it again with only music and sound effects, and narrates it himself, scene by scene, redoing any scene he wants. He hears it back, and sends it. She watches it at home whenever she wants.**
+
+**On nights he cannot narrate,** he can let his own voice clone read the story’s script instead (§4.6). He still hears it back before sending, and can replace any scene with his real voice.
 
 Four properties make this work where a blank record button would not:
 
@@ -325,7 +327,7 @@ Version 3.0 sets the product out in three tiers. One anchor carries the ritual; 
 
 | **Feature** | **Flow** | **What happens** | **His time** | **Who starts** |
 |---|---|---|---|---|
-| Narrated story | B, C | He picks a wordless animated story, watches it once, then narrates it scene by scene in his own voice. She watches it whenever she likes. | 10–12 min | Father |
+| Narrated story | B, C | He picks a wordless animated story, watches it once, then narrates it scene by scene in his own voice, or lets his voice clone read it (§4.6). She watches it whenever she likes. | 10–12 min (about 2 with his clone) | Father |
 
 ### Six lighter activities
 
@@ -385,27 +387,53 @@ One rule follows directly and is not negotiable: **notifications go to him, and 
 
 ## 4.6  The voice rule
 
-**Status: Settled. Written here so nobody has to re-argue it.**
+**Status: Changed on 14 December 2026 (was Settled). The rule is decided; the details marked Open below are not.**
 
-> **No generated human voice ever reaches either end of this product.**
+> **The only generated voice in this product is a clone of the father’s own voice, made with his consent and used only to narrate stories.**
 >
-> Generated pictures, music, sound effects, scene direction and story text are all acceptable. Voices are not — not his, not hers, not “cleaned up,” not “just tidied.” Three reasons:
->
-> —   **The effort is the gift.** A synthetic archive records nothing. The whole promise of accumulation depends on what accumulates being real.
->
-> —   **The mess is the payload.** Her mispronunciations, her losing the thread, his tiredness — a father seven thousand kilometres away is not short of clean narration. He is short of her.
->
-> —   **It would build the perfect target for an existing scam.** The canonical script in the region is “Dad, I’ve been arrested in Dubai.” India is the worst-hit country on earth: 47% of adults have been scammed by voice cloning or know someone who has. A database of voice models of migrant workers **and their children**, indexed by family, is precisely the asset those scammers are trying to assemble.
->
-> A technical collaborator will propose this, framed reasonably. It arose twice from different directions during a single afternoon of design work on version 2.0.
+> He records a short sample of his voice once, at setup. After that, on nights he has no time or no quiet corner to narrate, he can let his voice clone read a story’s script for him. He hears it before it is sent, can re-record any scene in his real voice, and can switch the clone off or delete it at any time. Her voice, and every other voice in the family, is never cloned or synthesised.
+
+### Why this changed
+
+Version 3.0 banned every generated voice. That rule made his narration the whole product and Q3 (“will he actually narrate, more than once?”) the load-bearing risk: a twelve-hour shift and a shared room are exactly the conditions under which a man records once and stops. A clone of his own voice lowers the cost of a story from 10–12 minutes to about two, so a tired week does not mean a silent week for her. The decision was taken by the project owner to save fathers time.
+
+### How the original three objections are handled
+
+—   **The effort is the gift.** Real narration stays the first choice in the flow, not the clone. Stories narrated by the clone are labelled as such for both adults. Whether a child values a clone-narrated story the same way is now an open research question (Q10), not an assumption.
+
+—   **The mess is the payload.** Her voice is never cloned, synthesised or tidied: everything she records reaches him as she said it. His real recordings are never altered beyond denoise, normalise and encode.
+
+—   **It would build the perfect target for an existing scam.** The canonical script in the region is “Dad, I’ve been arrested in Dubai,” and 47% of adults in India have been scammed by voice cloning or know someone who has. The risk is real, so the clone is fenced in:
+
+    —   Fathers only, opt-in, with consent recorded in his own voice at setup. Never the child, never the adult at home.
+
+    —   It only ever reads story scripts from the template library. No free text, no messages, no countdown lines, no companion lines. There is no feature anywhere that makes his clone say arbitrary words.
+
+    —   He approves every clone-narrated story before it is sent, like every generated video (§4.3).
+
+    —   The voice model lives with the voice provider, referenced by an ID that only the server holds. The app never holds the provider key. Deleting his account, or switching the clone off, deletes the voice model.
+
+    —   No audio of the child is ever used to make a voice. If her speech goes to a speech-recognition service, it is for transcription only.
+
+### Still open
+
+—   **Urdu and Punjabi quality.** Untested. Try it on the owner’s own voice before any father hears it.
+
+—   **Templates now need a script.** The clone reads text, so each template needs a short Urdu script per scene. Templates stay wordless on screen; the script is only for the clone.
+
+—   **Cost and tier.** Each clone-narrated story is a paid speech call. Whether it is free, capped or paid-tier only is undecided (§5.1).
+
+—   **Who is told, and how.** The adults see a label. Whether and how the child is told is undecided.
+
+—   **Keepsake exports.** Whether clone-narrated stories can leave the app at all.
 
 ## 4.7  Not building
 
 **Status: Settled. Each violates §4.2 or §4.5.**
 
-—   **Cloned or synthesised voices,** for the father or the child. See §4.6.
+—   **Cloned or synthesised voices of anyone but the father,** above all the child. His own clone is allowed only within the limits of §4.6.
 
-—   **AI-generated stories that replace his narration** rather than carrying it. The animation is the wrapper; his voice is the artefact. Never the reverse.
+—   **AI-generated stories that replace his narration** rather than carrying it. The animation is the wrapper; his voice, real or his own clone, is the artefact. Never a stock narrator in his place.
 
 —   **Discipline by proxy.** “I’ll tell your father” is a real household dynamic, and building it would cast him as the punisher — precisely the relationship §2.3 shows collapsing. Resist even if mothers ask for it.
 
@@ -465,7 +493,7 @@ Every companion behaviour must obey all seven. A behaviour that breaks one is cu
 
 —   **It only ever gets happier.** No hunger, needs or stats that drop. When nothing has arrived for two weeks, it plays contentedly. A companion that waits forlornly turns his absence into something she watches every day.
 
-—   **It never speaks words.** Chirps, purrs and bleats only. A talking companion is a generated voice (§4.6) and competes with Baba. His voice is the only one that speaks in the app.
+—   **It never speaks words.** Chirps, purrs and bleats only. A talking companion would be a generated voice and would compete with Baba. His voice is the only one that speaks in the app, and his voice clone is never used for the companion (§4.6).
 
 —   **It asks nothing of the adult at home.** No reminders, no feeding, no tasks (§4.5).
 
@@ -562,6 +590,7 @@ Version 1.0 had two independent mitigations: reframe her role (§4.5) and remove
 | Q7 | How many templates before a child stops asking — and does the library become a content treadmill we cannot step off? See §4.8. |
 | Q8 | Does the 4–12 band hold, or does the app need two modes? See §1.3. |
 | Q9 | Does the companion draw the child toward Baba or away from him? If she plays with it and skips his stories, it is drowning his voice — Q6 in a new form. Watch in weeks 2–3. See §4.9. |
+| Q10 | Does a story read by his voice clone mean as much to her as one he narrated himself? Does the clone sound like him in Urdu or Punjabi, and would he or the adult at home accept it? Does having the clone make him narrate for real less often? See §4.6. |
 
 ## 6.3  What would kill this idea
 
@@ -707,11 +736,16 @@ If you join this, these are the areas that need a person rather than a hand.
 | Shared calendar | ✓ | ✗ ongoing upkeep | ✓ | Rejected |
 | Discipline reporting | ✓ | Low | ✓ | Rejected on principle (§4.7) |
 | Family group feed | ✓ | ✗ | ✓ | Rejected (§4.7) |
-| Voice cloning, either party | ✓ | None | ✓ | Rejected permanently (§4.6) |
+| His voice clone reads a story (opt-in) | ✓ | None | ✓ | Planned, within the limits of §4.6 |
+| Cloning the child’s voice, or anyone else’s | ✓ | None | ✓ | Rejected (§4.6) |
 | Companion with needs or stats | ✓ | ✗ guilt mechanic | ✓ | Rejected (§4.9) |
 | Talking companion or chat | ✓ | None | ✗ text chat | Rejected (§4.6, §4.9) |
 
 # Appendix C — Change log
+
+## Since version 3.0 (working changes)
+
+—   **Changed: the voice rule (§4.6), 14 December 2026.** Version 3.0 banned every generated voice. The father may now opt in to a clone of his own voice, which can read a story’s script on nights he cannot narrate. The child’s voice, and everyone else’s, is still never cloned. Added Q10.
 
 ## From version 2.0 to 3.0
 

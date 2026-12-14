@@ -11,7 +11,10 @@ Start with `README.md` for the folder map, then `DECISIONS.md`.
   older doc's wording. If something you are asked to do contradicts a decision, point that out
   once, then do what the owner asks and log the change in `DECISIONS.md`.
 - Check the "Conflicts" section of `DECISIONS.md` before building anything to do with voice,
-  narration or captions. The docs currently disagree on AI narration.
+  narration or captions. Since 2026-12-14 the father may opt in to a clone of his own voice
+  (D15–D17); a stock AI narrator is still undecided.
+- Voice clone limits: father only, never the child or anyone else; it only reads approved story
+  scripts (no free-text endpoint); the voice-provider key and `voice_id`s stay on the server.
 
 ## Where things are
 

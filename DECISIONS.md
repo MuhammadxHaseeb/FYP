@@ -16,30 +16,30 @@ spec-and-wireframes-v2, `CAT` = feature-catalogue-v2, `CB` = companion-behaviour
 
 ## ⚠ Conflicts between documents (resolve first)
 
-### 1. Generated (AI) voice: banned, or the default narration?
+### 1. Generated (AI) voice: which one, if any, narrates a story?
 
-| Earlier docs (Aug–Oct) | Story Video Pipeline v2 (Dec 13, newest) |
-|---|---|
-| "No generated human voice ever reaches either end" (P §4.6, SH #1, SPEC §03, CAT §H, TS) | Every story ships as `full.mp4` **with AI narration and captions**. A parent *may* re-record in their own voice |
-| Templates are wordless, with no on-screen text (P §4.1, SH #4) | Captions on the AI-voiced video |
-| The father's narration *is* the product; AI stories must not replace it (P §4.7) | The father's voice is optional |
-| The phone plays scene images plus a manifest, with no server render (TS) | A finished mp4 per story |
+**Partly settled on 2026-12-14 by D15:** the father's *own* voice clone may narrate a story. The
+blanket ban ("no generated human voice ever", v3.0) is gone. What is still open is the **stock AI
+narrator** that Story Video Pipeline v2 makes the default.
 
-SVP2 says this itself: *"Confirm §4.6 is updated before building v2."* Things that would need
-re-checking if v2 stands: the scam-risk argument (P §4.6; it is about **cloned family voices**,
-which v2 still bans, rather than stock narrators); the literacy argument for wordless templates;
-risk Q3 ("will he narrate?"), which matters less if narration is optional; and the companion rule
-"his is the only voice that speaks".
+| Earlier docs (Aug–Oct) | Story Video Pipeline v2 (Dec 13) | Now (D15, Dec 14) |
+|---|---|---|
+| No generated human voice at either end | Every story ships as `full.mp4` **with a stock AI narrator and captions**; a parent *may* re-record | His own clone may narrate; never the child's voice, never anyone else's |
+| Templates are wordless, with no on-screen text (P §4.1, SH #4) | Captions on the AI-voiced video | Wordless on screen; each template gains an Urdu script per scene for the clone to read |
+| The father's narration *is* the product (P §4.7) | The father's voice is optional | His voice, real or cloned, is still the product. A stock narrator in his place is not allowed (P §4.7) |
+| The phone plays scene images plus a manifest, with no server render (TS) | A finished mp4 per story | Unchanged: still open |
 
-Since v2 is the newest, it may be the new direction. **Decision needed:** adopt v2 and update the
-proposal, or keep v1. A middle option: AI narration for the father's *preview* only (B.3), never
-sent to the child.
+**Decision still needed:** whether a stock AI narrator ships at all. Options: (a) none: the
+story is narrated by him, for real or by his clone; (b) stock narrator for the father's
+*preview* only (B.3), never sent to the child; (c) SVP2 as written. D15 makes (a) workable,
+because the clone removes most of the time cost that SVP2's stock narrator was solving.
 
 ### 2. Story preview before he records
 
 SPEC B.3 says to use a plain **human** reference narration, never synthetic. SH ("Assets") says
 to consider priming him with the **music-only** pass instead. SVP2 uses the **AI** narration as
-the default. Status: **Open**.
+the default. A new option since D15: preview the story read by **his own clone**, which shows
+him what it will sound like without setting a professional bar. Status: **Open**.
 
 ### 3. Age band
 
@@ -63,7 +63,7 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 | D4 | Notifications go to him, never to the home side | Strong | P §4.5 |
 | D5 | Feature set: 1 anchor (narrated story) + 6 light activities + capped generated video (his day / her video back) | Leaning | P §4.3 |
 | D6 | Always present: archive (kept forever), countdown (in his voice), companion | Leaning | P §4.3 |
-| D7 | Not building: voice cloning, discipline by proxy, shared calendars, family feeds, streaks, read receipts to him, social layer, manual growth tracker | Strong | P §4.7 |
+| D7 | Not building: cloning anyone's voice but the father's (never the child's), discipline by proxy, shared calendars, family feeds, streaks, read receipts to him, social layer, manual growth tracker | Strong (voice part changed 2026-12-14, see D15) | P §4.7 |
 | D8 | Removed in v2: Quran sabaq, bedside device, posted SD cards. Homework help deferred | Leaning (sabaq "most want revisited") | P App. C |
 | D9 | Pairing by 6-character family code; no accounts or passwords | Leaning | SPEC A.4, H.4 |
 | D10 | Daily task: playful, skippable, never tracked | Strong | SPEC M.3 |
@@ -71,6 +71,9 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 | D12 | Real voices are never altered beyond denoise / normalise / encode | Strong | SVP2, P §4.6 |
 | D13 | Public-domain or original stories only; no licensed characters | Strong | SPEC §05, SVP2 |
 | D14 | No text inside generated images (OCR check fails the scene) | Strong | SPEC §05, SVP2 |
+| D15 | **Father's voice clone.** He may opt in at setup (short sample, consent in his own voice). On nights he can't narrate, his clone reads the story's script. He hears it before sending, can redo any scene for real, can switch it off or delete it | Leaning (decided 2026-12-14) | Owner, P §4.6 |
+| D16 | Clone limits: father only; story scripts from the library only (no free text, messages, countdown or companion lines); he approves every clone-narrated story; labelled for both adults; voice model deleted with his account; no audio of the child is ever used to make a voice | Strong | P §4.6 |
+| D17 | Open around the clone: Urdu/Punjabi quality; does the child value it the same (Q10); cost and which tier pays; whether the child is told; keepsake exports of clone-narrated stories | Open | P §4.6, Q10 |
 
 ## Companion
 
@@ -108,6 +111,7 @@ sideways. SPEC §05 says 720p. Status: **Open**.
 | T8 | Spend logged per family and per video from day one; approval gate before any paid call | Strong | SVP2 |
 | T9 | Never retry a 4xx from Gemini / ElevenLabs | Strong | SVP2, reference LESSONS |
 | T10 | Visual style: family.co-inspired (Figtree + Inter, warm neutrals, two-tone flat illustrations). Urdu script Naskh vs Nastaliq undecided | Open (draft v1; final UI still to be designed) | design-system.md |
+| T11 | Voice cloning provider: ElevenLabs Instant Voice Cloning (about 1–3 min sample, one `voice_id` per father, reused for every story). Called only from the server; the key never reaches the app. Professional Voice Cloning (30+ min of audio) is too much to ask of fathers | Leaning (test on the owner's voice in Urdu first) | Owner |
 
 ## Research / FYP
 
@@ -128,6 +132,7 @@ Add a line whenever a decision changes. Newest first.
 
 | Date | Change | Why |
 |---|---|---|
+| 2026-12-14 | Voice rule changed: the father may opt in to a clone of his own voice to narrate stories (D15, D16, D17, T11). D7 narrowed. Conflict 1 partly settled. Proposal §4.6, §4.7, Q10 and the other docs updated | Owner's decision, to save fathers time. Lowers risk Q3 ("will he narrate more than once?") |
 | 2026-12-13 | Design system draft v1 (`docs/design/design-system.md`), styled after the family.co hero. A starting point; the final UI will replace it | Owner liked family.co's fonts, colours and illustrations |
 | 2026-12-13 | T1: app framework set to Flutter | Owner's choice; Rive Flutter runtime available |
 | 2026-12-13 | Story Video Pipeline v2 proposes AI narration as default (see Conflict 1) | Not yet reconciled with proposal §4.6 |

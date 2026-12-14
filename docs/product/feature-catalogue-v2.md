@@ -22,7 +22,7 @@ The core of the product. He is never asked to invent or to read — he chooses, 
 
 | **Feature** | **What happens** | **Who starts** | **Ages** |
 |---|---|---|---|
-| **Story template** | He picks a short animated story, watches it once, then plays it again with only music and sound and narrates it himself. His voice becomes the story. | Father | 4–12 |
+| **Story template** | He picks a short animated story, watches it once, then plays it again with only music and sound and narrates it himself. His voice becomes the story. On nights he can't, his own voice clone can read the story's script instead (opt-in, added 14 December 2026). | Father | 4–12 |
 | **Picture-prompt story** | No template — just illustrations he talks over freely. Easier to produce, and the same picture appears on her screen. | Father | 4–9 |
 | **Two-author story** | He stops mid-sentence. She continues it. He continues after that. One story, weeks long, two voices. | Either | 6–12 |
 | **Branching story** | He records two endings. She picks one, and her choice decides what he is asked to record next. | Father | 5–10 |
@@ -116,8 +116,8 @@ What separates this from a messaging app. Everything above accumulates into this
 
 # H.  Deliberately not building
 
-> Cloned or synthesised voices, for the father or the child — the human voice is the entire payload, and a voice-model database of migrant workers and their children indexed by family is precisely the asset the regional scam industry is trying to assemble.
+> Cloned or synthesised voices of anyone but the father, above all the child. *(Changed 14 December 2026: the father may opt in to a clone of his own voice to narrate stories, within the limits in proposal §4.6 and DECISIONS D15–D17. The scam risk of a voice-model database is why those limits exist.)*
 >
-> AI-generated stories that replace his narration rather than carrying it. Discipline by proxy. Shared calendars and family group feeds. Streaks or counters she can break. Read receipts shown to him. Any social or public layer. Manually-entered growth trackers.
+> AI-generated stories that replace his narration (real or his own clone) rather than carrying it. Discipline by proxy. Shared calendars and family group feeds. Streaks or counters she can break. Read receipts shown to him. Any social or public layer. Manually-entered growth trackers.
 
 Nothing here is validated. Zero families have responded.
